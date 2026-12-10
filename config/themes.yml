@@ -6,3 +6,5 @@ default:
     - pink
     - orange
     - cyan
+mastodon-bird-ui-auto:
+  path: styles/mastodon-bird-ui-auto.scss
